@@ -1,0 +1,3 @@
+and = 7408 1,2input 3out
+or = 7432    same
+X-OR = 7486 same 
